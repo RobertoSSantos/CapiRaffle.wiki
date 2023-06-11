@@ -6,6 +6,6 @@ Para a documentação referente à API criada para o consumo e funcionamento da 
 O CapiRaffle foi um projeto criado com o propósito de validação de nota para as disciplinas de Desenvolvimento de Aplicativos Móveis e de Linguagem de Programação 3 do curso de Engenharia de Computação do Centro Universitário SENAI CIMATEC.
 Trata-se de um aplicativo de rifas, onde é possível cadastrar uma rifa e marcar seus números já escolhidos.
 # Links
-Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/Main) para consultar informações sobre a main.
-Clique aqui(link) para consultar sobre os fragmentos
-Clique aqui(link) para consultar o dicionário de dados
+* Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/Main) para consultar informações sobre a main.
+* Clique aqui(link) para consultar sobre os fragmentos
+* Clique aqui(link) para consultar o dicionário de dados
