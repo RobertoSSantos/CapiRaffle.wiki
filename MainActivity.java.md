@@ -1,4 +1,3 @@
-MainActivity.java
 # Variáveis
 
 # Funções
