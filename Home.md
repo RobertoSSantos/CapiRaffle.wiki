@@ -1,7 +1,11 @@
+# Introdução
 Bem vindo à wiki do CapiRaffle!
-Aqui você vai encontrar a documentação do projeto respectiva ao front end do projeto, ou seja, sua main e manifests .java, arquivos .xml e dicionário de dados.
+Aqui você vai encontrar a documentação do projeto respectiva ao front end do projeto: sua main e manifests .java, arquivos .xml e dicionário de dados.
 Para a documentação referente à API criada para o consumo e funcionamento da aplicação, clique aqui(link).
-Vamos começar!
-Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/Main) para consultar a main.
-Clique aqui(link) para consultar os fragmentos
+# Sobre o projeto
+O CapiRaffle foi um projeto criado com o propósito de validação de nota para as disciplinas de Desenvolvimento de Aplicativos Móveis e de Linguagem de Programação 3 do curso de Engenharia de Computação do Centro Universitário SENAI CIMATEC.
+Trata-se de um aplicativo de rifas, onde é possível cadastrar uma rifa e marcar seus números já escolhidos.
+# Links
+Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/Main) para consultar informações sobre a main.
+Clique aqui(link) para consultar sobre os fragmentos
 Clique aqui(link) para consultar o dicionário de dados
