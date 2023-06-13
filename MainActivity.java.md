@@ -1,5 +1,1 @@
-# Variáveis
-
-# Funções
-## onCreate(Bundle savedInstanceState)
-Função que é executada na build do aplicativo para inicializa-lo com as devidas condições. 
+Há apenas o método onCreate para a build do aplicativo
