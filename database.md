@@ -1,0 +1,2 @@
+# Database
+Classe referente ao banco de dados local, com as tabelas utilizadas no projeto. Há métodos para a criação e atualização das tabelas usando comandos SQL locais. Para mais informações sobre as tabelas, consulte o [dicionário de dados]()
