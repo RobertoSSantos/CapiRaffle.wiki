@@ -9,7 +9,7 @@ Trata-se de um aplicativo de rifas, onde é possível cadastrar uma rifa e marca
 * Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/api) para consultar sobre a api.
 * Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/DAO) para consultar sobre a DAO.
 * Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/database) para consultar sobre o database.
-* Clique [aqui]() para consultar o dicionário de dados.
+* Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/Dicionário-de-dados) para consultar o dicionário de dados.
 * Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/fragments) para consultar sobre os fragmentos.
 * Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/models) para consultar sobre os modelos.
 * Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/Main) para consultar informações sobre a main.
