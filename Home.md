@@ -6,7 +6,7 @@ O CapiRaffle foi um projeto criado com o propósito de validação de nota para 
 Trata-se de um aplicativo de rifas, onde é possível cadastrar uma rifa e marcar seus números já escolhidos.
 # Links
 * Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/adapters) para consultar sobre os adapters.
-* Clique [aqui]() para consultar sobre a api.
+* Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/api) para consultar sobre a api.
 * Clique [aqui]() para consultar sobre a DAO.
 * Clique [aqui]() para consultar sobre o database.
 * Clique [aqui](https://github.com/RobertoSSantos/CapiRaffle/wiki/fragments) para consultar sobre os fragmentos.
